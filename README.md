@@ -7,6 +7,7 @@ My daily Data Structures and Algorithms practice using Python.
 - Day 01: Arrays and Hashing
 - Day 02: Array Problems
 - Day 03: String Problems
+- Day 04: Two Pointers
 
 ## Language
 Python 3
