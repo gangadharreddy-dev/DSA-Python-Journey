@@ -9,6 +9,7 @@ My daily Data Structures and Algorithms practice using Python.
 - Day 03: String Problems
 - Day 04: Two Pointers
 - Day 05: Sliding Window
+- Day 06: Stack
 
 ## Language
 Python 3
