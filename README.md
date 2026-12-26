@@ -10,6 +10,7 @@ My daily Data Structures and Algorithms practice using Python.
 - Day 04: Two Pointers
 - Day 05: Sliding Window
 - Day 06: Stack
+- Day 07: Binary Search
 
 ## Language
 Python 3
