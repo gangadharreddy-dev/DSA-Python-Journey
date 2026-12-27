@@ -11,6 +11,7 @@ My daily Data Structures and Algorithms practice using Python.
 - Day 05: Sliding Window
 - Day 06: Stack
 - Day 07: Binary Search
+- Day 08: Linked Lists
 
 ## Language
 Python 3
