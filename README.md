@@ -13,6 +13,7 @@ My daily Data Structures and Algorithms practice using Python.
 - Day 07: Binary Search
 - Day 08: Linked Lists
 - Day 09: Trees
+- Day 10: Heaps
 
 ## Language
 Python 3
