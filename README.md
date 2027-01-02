@@ -14,6 +14,7 @@ My daily Data Structures and Algorithms practice using Python.
 - Day 08: Linked Lists
 - Day 09: Trees
 - Day 10: Heaps
+- Day 11: Graphs
 
 ## Language
 Python 3
